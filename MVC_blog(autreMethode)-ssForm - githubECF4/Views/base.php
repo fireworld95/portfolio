@@ -31,6 +31,10 @@
                         <li class="nav-item">
                             <a class="nav-link" href="index.php?controller=creation&action=index">Mes créations</a>
                         </li>
+                                        /**ajour du lien page Contact **/
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.php?controller=contact&action=index">Contact</a>
+                        </li>
                     </ul>
                 </div>
             </div>
